@@ -1,14 +1,12 @@
-# Aplikasi Prediksi Penjualan Retail (Android - Kotlin)
+## Prediksi Penjualan Retail (Android)
 
-Aplikasi mobile berbasis Android (Kotlin + Jetpack Compose) untuk memprediksi estimasi penjualan bulanan produk *online retail* menggunakan model **XGBoost Regressor** yang telah dikonversi ke format **ONNX** agar berjalan secara *offline* di perangkat.
+Aplikasi Android (Kotlin) untuk memprediksi penjualan bulanan produk retail menggunakan model XGBoost (`model_prediksi_retail_xgb.onnx`).
 
-## Cara Mengunduh & Menginstal Aplikasi (.apk)
-1. Buka menu **Releases** pada panel di sebelah kanan halaman repositori ini (atau buka tautan: `https://github.com/<username>/<nama-repo>/releases`).
-2. Pada bagian **Assets**, klik dan unduh file **`RetailForecast-v1.0.apk`**.
-3. Instal file `.apk` tersebut pada perangkat Android (minimal Android 8.0 / API 26).
+### Download Aplikasi (.apk)
+1. Buka menu **Releases** di sebelah kanan halaman ini (atau buka `https://github.com/<username>/<nama-repo>/releases`).
+2. Download file `RetailForecast-v1.0.apk` di bagian **Assets**, lalu install di HP Android.
 
-## Letak File Penting dalam Source Code
-* **Model Machine Learning:** `app/src/main/assets/model_prediksi_retail_xgb.onnx`
-* **Arsip Model Joblib (Part 2):** `app/src/main/assets/model_prediksi_retail_xgb.joblib`
-* **Engine Prediksi (ONNX Runtime):** `app/src/main/java/.../RetailPredictor.kt`
-* **Tampilan Antarmuka (UI):** `app/src/main/java/.../MainActivity.kt`
+### Lokasi File Penting
+- Model ML: `app/src/main/assets/model_prediksi_retail_xgb.onnx`
+- Kode prediksi: `app/src/main/java/.../RetailPredictor.kt`
+- Tampilan aplikasi: `app/src/main/java/.../MainActivity.kt`
